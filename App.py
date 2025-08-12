@@ -77,8 +77,8 @@ def job():
 if __name__ == "__main__":
     scheduler = BlockingScheduler(timezone=timezone('Asia/Kolkata'))
     
-    # Run every day at 18:30 IST
-    scheduler.add_job(job, 'cron', hour=18, minute=30)
+    scheduler.add_job(job, 'cron', hour=20, minute=00)
     
-    print("✅ Bot started. Will send report daily at 6:30 PM IST...")
+    print("✅ Bot started. Will send report daily at 8:00 PM IST...")
     scheduler.start()
+
