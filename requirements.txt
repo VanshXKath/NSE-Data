@@ -1,0 +1,25 @@
+# Web scraping
+requests==2.32.4
+beautifulsoup4==4.13.4
+
+# Data analysis
+pandas==2.3.1
+numpy==1.26.4
+
+# Plotting / Charts
+matplotlib==3.8.2
+
+# Telegram bot (async)
+python-telegram-bot==22.3
+
+# Task scheduling
+APScheduler==3.11.0
+
+# Environment variables
+python-dotenv==1.0.1
+
+# NSE API helper library
+nsepython==2.97
+
+# Timezone handling
+pytz==2024.1
